@@ -1,0 +1,6 @@
+__pycache__/
+build/
+dist/
+*.spec
+*.img
+.DS_Store
